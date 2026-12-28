@@ -1,0 +1,8 @@
+-- Starts PinchZoom when DaVinci Resolve opens. Delete this file to stop the automatic start.
+os.execute([[
+LOG="$HOME/Library/Caches/pinchzoom-autostart.log"
+PY="/Applications/DaVinci Resolve/DaVinci Resolve.app/Contents/Resources/ResolvePython/ResolvePython"
+SCRIPT="$HOME/Library/Application Support/Blackmagic Design/DaVinci Resolve/Fusion/Scripts/Utility/PinchZoom.py"
+date > "$LOG"
+PINCHZOOM_AUTO=1 "$PY" -u "$SCRIPT" >> "$LOG" 2>&1 < /dev/null &
+]])
