@@ -21,7 +21,7 @@ Tested on DaVinci Resolve Studio 21.2.2 and macOS 27.3.1. The free version of Re
 
 ## Install
 
-1. Download **[PinchZoom-Setup.pkg](https://github.com/VaddaDev/pinchzoom-resolve/releases/latest/download/PinchZoom-Setup.pkg)** and open it.
+1. Download **[PinchZoom-Setup.pkg](https://github.com/heyvadda/pinchzoom-resolve/releases/latest/download/PinchZoom-Setup.pkg)** and open it.
 2. The setup is not signed by an Apple developer account, so macOS blocks it the first time. Go to **System Settings > Privacy & Security**, scroll down and click **Open Anyway**.
 3. Follow the steps in the setup.
 4. In Resolve, choose **Workspace > Scripts > PinchZoom**.
