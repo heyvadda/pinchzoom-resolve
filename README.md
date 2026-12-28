@@ -21,10 +21,13 @@ Tested on DaVinci Resolve Studio 21.2.2 and macOS 27.3.1. The free version of Re
 
 ## Install
 
-1. Download this repository and open Terminal in its folder.
-2. Run `bash install.sh`.
-3. In Resolve, choose **Workspace > Scripts > PinchZoom**.
-4. The first time, PinchZoom shows a page with an **Open System Settings** button. Click it and turn on **DaVinci Resolve** in the list.
+1. Download **[PinchZoom-Setup.pkg](https://github.com/VaddaDev/pinchzoom-resolve/releases/latest/download/PinchZoom-Setup.pkg)** and open it.
+2. The setup is not signed by an Apple developer account, so macOS blocks it the first time. Go to **System Settings > Privacy & Security**, scroll down and click **Open Anyway**.
+3. Follow the steps in the setup.
+4. In Resolve, choose **Workspace > Scripts > PinchZoom**.
+5. The first time, PinchZoom shows a page with an **Open System Settings** button. Click it and turn on **DaVinci Resolve** in the list.
+
+To install from the source instead, download this repository and run `bash install.sh` in its folder. `bash build-setup.sh` builds the setup file.
 
 PinchZoom then starts together with Resolve. To zoom the timeline at the pointer instead of the playhead, turn on **View > Zoom Around Mouse Pointer** in Resolve.
 
@@ -44,7 +47,7 @@ macOS lists this permission under **System Settings > Privacy & Security**, as A
 
 ## Uninstall
 
-Run `bash uninstall.sh`, then quit Resolve.
+Download this repository, run `bash uninstall.sh` in its folder, then quit Resolve.
 
 ## License
 
